@@ -58,6 +58,10 @@ If Windows shows "Windows protected your PC", click **More info**, then **Run an
 ![Friends screen](images/Screenshot_4.png) 
 ![Config screen with custom theme](images/Screenshot_5.png) 
 
+## Discord
+
+- Link:https://discord.gg/jcmQTScUyt
+
 ## Requirements
 
 - Windows 10 or 11 (64-bit)
