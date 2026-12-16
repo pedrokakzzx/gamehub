@@ -2,7 +2,7 @@
 
 A Windows game launcher with friends, private and group chat, group voice calls, and screen sharing.
 
-![version](https://img.shields.io/badge/version-1.0.4-e11d2e)
+![version](https://img.shields.io/badge/version-1.0.41-e11d2e)
 ![platform](https://img.shields.io/badge/platform-Windows-blue)
 ![status](https://img.shields.io/badge/status-closed%20beta-orange)
 
