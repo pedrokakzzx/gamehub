@@ -52,6 +52,12 @@ If Windows shows "Windows protected your PC", click **More info**, then **Run an
 - Start automatically with Windows
 - Notification when a new version is available
 
+![Start screen](images/Screenshot_1.png) 
+![Library screen](images/Screenshot_2.png) 
+![Stats screen](images/Screenshot_3.png) 
+![Friends screen](images/Screenshot_4.png) 
+![Config screen with custom theme](images/Screenshot_5.png) 
+
 ## Requirements
 
 - Windows 10 or 11 (64-bit)
