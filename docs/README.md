@@ -57,6 +57,7 @@ If Windows shows "Windows protected your PC", click **More info**, then **Run an
 ![Stats screen](images/Screenshot_3.png) 
 ![Friends screen](images/Screenshot_4.png) 
 ![Config screen with custom theme](images/Screenshot_5.png) 
+![icon](images/icon.png) 
 
 ## Discord
 
